@@ -2,6 +2,8 @@ class ClaudeKvmDaemon < Formula
   desc "Service that holds VNC connections, and the MCP server sessions reach it by"
   homepage "https://github.com/ARAS-Workspace/claude-kvm"
   url "https://github.com/ARAS-Workspace/claude-kvm/releases/download/daemon-v2.0.0/claude-kvm-daemon-2.0.0-darwin-arm64.tar.gz"
+  # Named, because Homebrew reads "64" out of "arm64" in the archive's name
+  version "2.0.0"
   sha256 "4fa1a7f5aa0cf0145a60809497946c6491db95ca5c7c3ff8564816bda8d8992b"
   license "GPL-3.0-or-later"
 
